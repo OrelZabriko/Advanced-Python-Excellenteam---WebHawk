@@ -1,7 +1,0 @@
-# Use this workspace to collaborate
-workspace:
-  id: 86cce712-ef4e-47b2-8d5e-2d0ef057f44d
-
-localResources:
-  collections:
-    - ../WebHawk - Advanced Python Excellenteam.postman_collection.json
